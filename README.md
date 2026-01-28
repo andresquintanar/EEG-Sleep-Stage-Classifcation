@@ -1,6 +1,6 @@
 # Sleep Stage Classification Using EEG (CNN)
 
-## 📌 Project Overview
+## Project Overview
 
 This project focuses on classifying human sleep stages using Electroencephalography (EEG) signals and a Convolutional Neural Network (CNN). The model is designed to automatically identify different sleep stages such as Wake, REM, and NREM from raw EEG recordings.
 
@@ -8,7 +8,7 @@ The goal of this project is to demonstrate how machine learning and deep learnin
 
 ---
 
-## 📊 Dataset
+## Dataset
 
 This project relies on publicly available EEG sleep data from OpenNeuro:
 
@@ -20,7 +20,7 @@ Please download the dataset directly from OpenNeuro before running the code. Due
 
 ---
 
-## ⚙️ Project Features
+## Project Features
 
 * Preprocessing of raw EEG signals
 * Feature extraction and normalization
@@ -30,7 +30,7 @@ Please download the dataset directly from OpenNeuro before running the code. Due
 
 ---
 
-## 🧠 Technologies Used
+## Technologies Used
 
 * Python
 * NumPy
@@ -42,7 +42,7 @@ Please download the dataset directly from OpenNeuro before running the code. Due
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 project-folder/
@@ -54,7 +54,7 @@ project-folder/
 
 ---
 
-## 🚀 How to Run the Project
+## How to Run the Project
 
 ### 1. Clone the Repository
 
@@ -94,7 +94,7 @@ Open `SleepClassificationProject.ipynb` and run all cells.
 
 ---
 
-## 📈 Results
+## Results
 
 The model demonstrates strong performance in classifying sleep stages from EEG data. Evaluation metrics such as accuracy and confusion matrices are used to assess model reliability.
 
@@ -102,7 +102,7 @@ Detailed results can be found within the notebook.
 
 ---
 
-## ⚠️ Notes
+## Notes
 
 * Large datasets are excluded from this repository.
 * Make sure file paths in the notebook match your local dataset location.
@@ -110,7 +110,7 @@ Detailed results can be found within the notebook.
 
 ---
 
-## 📜 License & Data Usage
+## License & Data Usage
 
 Please follow OpenNeuro’s data usage and citation guidelines when using the dataset.
 
