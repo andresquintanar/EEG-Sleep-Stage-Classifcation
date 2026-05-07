@@ -19,7 +19,10 @@ This project relies on publicly available EEG sleep data from OpenNeuro:
 Please download the dataset directly from OpenNeuro before running the code. Due to size limitations, the dataset is not included in this repository.
 
 ---
+## Published Poster
+<img width="2500" height="2142" alt="Classifying Sleep Stages Final Poster  (1)" src="https://github.com/user-attachments/assets/f3d72d1a-f28c-4065-a56e-9db380e1ce3c" />
 
+---
 ## Project Features
 
 * Preprocessing of raw EEG signals
